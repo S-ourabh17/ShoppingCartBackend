@@ -75,7 +75,7 @@ public class ShopConfig {
                 .authorizeHttpRequests(auth -> auth.requestMatchers(SECURED_URLS.toArray(String[]::new)).authenticated()
                                 .anyRequest().permitAll());
         http.authenticationProvider(daoauthenticationProvider());
-        http.addFilterBefore(authTokenFilter(jwtUtils,userDetailsService), UsernamePasswordAuthenticationFilter.class);
+        http.addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class);
         return http.build();
     }
 
