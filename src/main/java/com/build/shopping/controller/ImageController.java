@@ -49,6 +49,7 @@ public class ImageController {
     }
 
 
+    @PreAuthorize("hasRole('ROLE_ADMIN')")
     @PutMapping("image/{imageId}/update")
     public ResponseEntity<ApiResponse> updateImage(@PathVariable long imageId, @RequestBody MultipartFile file){
         try{
