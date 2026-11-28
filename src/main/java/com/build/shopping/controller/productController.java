@@ -45,6 +45,7 @@ public class productController {
     }
 
     @PutMapping("/add")
+    @PreAuthorize("hasRole('ROLE_ADMIN')")
     public ResponseEntity<ApiResponse> addProduct(@RequestBody AddProductRequest product){
         try{
            Product theProduct =  productService.addProduct(product);
