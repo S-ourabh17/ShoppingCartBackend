@@ -46,10 +46,6 @@ public class ShopConfig {
         return new BCryptPasswordEncoder();
     }
 
-    @Bean
-    public AuthTokenFilter authTokenFilter(JwtUtils jwtUtils, ShopUserDetailsService userDetailsService){
-        return new AuthTokenFilter(jwtUtils, userDetailsService);
-    }
 
     @Bean
     public DaoAuthenticationProvider daoauthenticationProvider(){
