@@ -28,6 +28,7 @@ public class ImageController {
     private final IImageService imageService;
 
 
+    @PreAuthorize("hasRole('ROLE_ADMIN')")
     @PostMapping("/upload")
     public ResponseEntity<ApiResponse> saveImage( @RequestParam List<MultipartFile> files, @RequestParam Long productId){
         try{
