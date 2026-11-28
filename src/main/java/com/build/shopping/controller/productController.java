@@ -112,7 +112,7 @@ public class productController {
     }
 
 
-    @GetMapping("products/{name}/product")
+    @GetMapping("/{name}/product")
     public ResponseEntity<ApiResponse> getProductsByName(@PathVariable String name){
         try {
             List<Product> products = productService.getProductsByName(name);
