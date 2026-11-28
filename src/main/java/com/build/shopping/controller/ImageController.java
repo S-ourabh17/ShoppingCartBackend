@@ -67,6 +67,7 @@ public class ImageController {
         return ResponseEntity.status(INTERNAL_SERVER_ERROR).body(new ApiResponse("Update Failed", INTERNAL_SERVER_ERROR));
     }
 
+    @PreAuthorize("hasRole('ROLE_ADMIN')")
     @DeleteMapping("image/{imageId}/delete")
     public ResponseEntity<ApiResponse> deleteImage(@PathVariable long imageId){
         try {
