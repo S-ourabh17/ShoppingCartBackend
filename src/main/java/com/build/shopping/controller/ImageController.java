@@ -40,6 +40,7 @@ public class ImageController {
         }
     }
 
+    @PreAuthorize("hasAllRoles('ROLE_USER', 'ROLE_ADMIN')")
     @GetMapping("image/download/{imageId}")
     public ResponseEntity<Resource> downloadImage(@PathVariable Long imageId) throws Exception{
         Image image = imageService.getImageById(imageId);
