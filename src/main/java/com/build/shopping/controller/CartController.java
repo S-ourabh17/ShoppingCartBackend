@@ -21,6 +21,7 @@ public class CartController {
     private final ICartService cartService;
 
 
+    @PreAuthorize("hasAnyRole('ADMIN', 'USER')")
     @GetMapping("/{cartId}/my-cart")
     public ResponseEntity<ApiResponse> getCart(@PathVariable Long cartId){
         try {
