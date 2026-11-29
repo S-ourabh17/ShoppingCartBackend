@@ -25,6 +25,7 @@ public class Role {
     }
 
 
+    @JsonIgnore
     @ManyToMany(mappedBy = "role")
     private Collection<User> users = new HashSet<>();
 }
