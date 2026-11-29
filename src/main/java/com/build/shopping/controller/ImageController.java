@@ -39,8 +39,7 @@ public class ImageController {
             return ResponseEntity.status(INTERNAL_SERVER_ERROR).body(new ApiResponse("Upload Failed", e.getMessage()));
         }
     }
-
-    @PreAuthorize("hasAllRoles('ROLE_USER', 'ROLE_ADMIN')")
+    
     @GetMapping("image/download/{imageId}")
     public ResponseEntity<Resource> downloadImage(@PathVariable Long imageId) throws Exception{
         Image image = imageService.getImageById(imageId);
