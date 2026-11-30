@@ -6,7 +6,6 @@ import com.build.shopping.model.Image;
 import com.build.shopping.response.ApiResponse;
 import com.build.shopping.service.image.IImageService;
 import lombok.RequiredArgsConstructor;
-import org.apache.coyote.Response;
 import org.springframework.core.io.ByteArrayResource;
 import org.springframework.core.io.Resource;
 import org.springframework.http.HttpHeaders;
