@@ -383,8 +383,8 @@ Through this project, I explored:
 
 **Sourabh Sharma**
 
-- GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/YOUR_PROFILE/)
+- GitHub: [My Github Profile](https://github.com/S-ourabh17)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/sourabh-7223a3362/)
 
 ---
 
