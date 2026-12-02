@@ -381,7 +381,7 @@ Through this project, I explored:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Sourabh Sharma**
 
 - GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
 - LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/YOUR_PROFILE/)
